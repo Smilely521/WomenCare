@@ -1,0 +1,59 @@
+:root {
+  --accent: #ff0066;
+  --muted: #777;
+  --bg: #fff6fb;
+}
+
+/* blur background */
+.page-bg {
+  position: fixed;
+  inset: 0;
+  background-image: url("../images/bg_blur.jpg");
+  background-size: cover;
+  background-position: center;
+  filter: blur(8px) brightness(0.95);
+  z-index: 0;
+}
+
+.doctor-container {
+  position: relative;
+  z-index: 2;
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  display: flex;
+  gap: 20px;
+}
+
+.doctor-card,
+.tips-card {
+  background: white;
+  padding: 20px;
+  border-radius: 14px;
+  flex: 1;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.08);
+}
+
+.doctor-card h2,
+.tips-card h2 {
+  margin-bottom: 12px;
+  color: var(--accent);
+}
+
+#tipsList li {
+  margin: 8px 0;
+  color: var(--muted);
+}
+
+.back-btn {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: var(--accent);
+  padding: 10px 20px;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+}

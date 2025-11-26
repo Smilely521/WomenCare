@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WomenCare — History</title>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="assets/css/history.css" />
+</head>
+<body>
+  <main class="container">
+    <h2>Period History — Step 3</h2>
+    <p class="muted">Enter up to 3 previous period start dates (most recent last)</p>
+
+    <form id="historyForm" class="history-form">
+      <label>1st previous start date (oldest)
+        <input type="date" id="h1" />
+      </label>
+
+      <label>2nd previous start date
+        <input type="date" id="h2" />
+      </label>
+
+      <label>3rd previous start date (most recent)
+        <input type="date" id="h3" />
+      </label>
+
+      <div class="actions">
+        <button type="button" id="saveHistory" class="btn primary">Save & Predict</button>
+        <button type="button" id="clearHistory" class="btn">Clear</button>
+      </div>
+    </form>
+  </main>
+
+  <script src="assets/js/history.js" defer></script>
+</body>
+</html>

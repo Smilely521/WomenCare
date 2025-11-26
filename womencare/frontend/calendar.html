@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WomenCare — Calendar</title>
+  <link rel="stylesheet" href="assets/css/common.css" />
+  <link rel="stylesheet" href="assets/css/calendar.css" />
+</head>
+<body>
+  <!-- blurred background image (place bg_blur.jpg in assets/images) -->
+  <div class="page-bg"></div>
+
+  <main class="calendar-page">
+    <header class="cal-header">
+      <button id="prevMonthBtn" class="nav-btn" aria-label="prev">&#8249;</button>
+
+      <div id="monthLabel" class="month-label">Month</div>
+
+      <button id="nextMonthBtn" class="nav-btn" aria-label="next">&#8250;</button>
+
+      <button id="clearHistoryBtn" class="small-btn">Clear History</button>
+
+      
+    </header>
+
+    <section class="calendar-area">
+      <div class="weekdays">
+        <div>Sun</div><div>Mon</div><div>Tue</div><div>Wed</div><div>Thu</div><div>Fri</div><div>Sat</div>
+      </div>
+
+      <div id="daysGrid" class="days-grid" aria-live="polite"></div>
+
+      <div class="actions-row">
+        <button id="predictBtn" class="predict-btn">Predict Next Period</button>
+      </div>
+    </section>
+
+    
+
+  <script src="assets/js/calendar.js" defer></script>
+</body>
+</html>

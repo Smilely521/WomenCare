@@ -1,0 +1,15 @@
+:root{
+  --pink:#ff5aa3; --accent:#ff0066; --bg:#fff7fc; --muted:#777;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;color:#222}
+.container{max-width:1100px;margin:28px auto;padding:18px}
+.center{text-align:center}
+.lead{color:var(--muted)}
+.btn{padding:9px 14px;border-radius:10px;border:none;cursor:pointer;background:#eee}
+.btn.primary{background:var(--pink);color:white}
+label{display:block;margin:10px 0;color:#444}
+input,select,textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #ddd}
+.actions{margin-top:18px}
+.side-art{max-width:420px;width:100%;border-radius:10px;display:block}
+.muted{color:var(--muted)}

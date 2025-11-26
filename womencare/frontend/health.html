@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Health — Step 1</title>
+<link rel="stylesheet" href="assets/css/health.css">
+</head>
+
+<body>
+
+<div class="page-bg"></div>
+
+<main class="health-box">
+
+    <h2 class="title">Health — Step 1</h2>
+
+    <div class="form-area">
+
+        <label>Age</label>
+        <input type="number" id="age">
+
+        <label>Height (cm)</label>
+        <input type="number" id="height">
+
+        <label>Weight (kg)</label>
+        <input type="number" id="weight">
+
+        <label>BMI</label>
+        <input type="text" id="bmi" readonly>
+
+        <label>Stress Level (1–5)</label>
+        <input type="range" id="stress" min="1" max="5" value="3">
+
+        <label>Sleep Hours</label>
+        <input type="number" id="sleep">
+
+        <button id="nextBtn" class="btn-next">Next → Symptoms</button>
+
+    </div>
+
+</main>
+
+<script src="assets/js/health.js"></script>
+</body>
+</html>
