@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>WomenCare — Summary</title>
+
+  <link rel="stylesheet" href="assets/css/summary.css" />
+</head>
+<body>
+  <div class="page-bg"></div>
+
+  <main class="page-wrapper">
+    <div class="summary-card" id="summaryCard">
+      <h2>Health Details</h2>
+      <div class="data-box" id="healthBox">
+        <p>Age: <span id="age">-</span></p>
+        <p>Height: <span id="height">-</span> cm</p>
+        <p>Weight: <span id="weight">-</span> kg</p>
+        <p>BMI: <span id="bmi">-</span></p>
+      </div>
+
+      <h2>Period History</h2>
+      <div class="data-box" id="historyBox">Loading...</div>
+
+      <h2>Cycle Insights</h2>
+      <div class="data-box" id="insightsBox">
+        <p>Average Cycle Length: <span id="avgCycle">-</span> days</p>
+        <p>Next Expected Period: <span id="nextPeriod">-</span></p>
+      </div>
+
+      <h2>Period Graph</h2>
+      <div class="graph-box">
+        <canvas id="periodGraph" width="600" height="160"></canvas>
+      </div>
+
+      <div class="actions">
+        <button id="backToCalendar" class="btn soft">Back to Calendar</button>
+        <button id="doctorBtn" class="btn primary" style="display:none">Doctor Suggestions</button>
+        <button id="startOver" class="btn soft">Start Over</button>
+        <button onclick="window.location.href='doctor.html'" 
+        style="margin-top:20px; padding:10px 20px; border-radius:10px; background:#ff7fc1; color:white; border:none;">
+        Suggestions & Tips
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <script src="assets/js/summary.js" defer></script>
+</body>
+</html>
